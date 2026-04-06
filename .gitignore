@@ -1,2 +1,5 @@
 test/
 *.svg
+
+__pycache__/
+grad_env/
